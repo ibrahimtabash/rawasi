@@ -26,39 +26,22 @@
 </section>
 
 
-{{-- Market Strip --}}
-<section class="market-strip">
-
-    <div class="site-container">
-
-        <span aria-hidden="true">♧</span>
-
-        <div>
-
-            <h2>
-                {{ __('products.market.title') }}
-            </h2>
-
-            <p>
-                {{ __('products.market.description') }}
-            </p>
-
+{{-- Market and product overview --}}
+<section class="section product-overview-section">
+    <div class="site-container product-overview">
+        <div class="product-overview-copy">
+            <span class="eyebrow green">{{ __('products.market.eyebrow') }}</span>
+            <h2>{{ __('products.market.title') }}</h2>
+            <p>{{ __('products.market.description') }}</p>
         </div>
-
+        <div
+            class="product-overview-image"
+            role="img"
+            aria-label="{{ __('products.market.image_alt') }}"
+            style="--product-cement-image: url('{{ asset('assets/images/product/rawasi.jpeg') }}');"
+        ></div>
     </div>
-
 </section>
-
-
-{{-- Cement Product Visual --}}
-<section class="product-cement-section">
-    <div
-        class="site-container product-cement-visual"
-        aria-hidden="true"
-        style="--product-cement-image: url('{{ asset('assets/images/product/rawasi.jpeg') }}');"
-    ></div>
-</section>
-
 
 {{-- Products --}}
 <section class="section">
@@ -109,54 +92,7 @@
         </div>
 
 
-        {{-- Calculator --}}
-        <div class="calculator">
 
-            <div>
-
-                <span>
-                    {{ __('products.calculator.label') }}
-                </span>
-
-                <h3>
-                    {{ __('products.calculator.title') }}
-                </h3>
-
-            </div>
-
-            <label>
-                {{ __('products.calculator.area') }}
-
-                <input
-                    id="areaInput"
-                    type="number"
-                    min="1"
-                    value="16"
-                >
-            </label>
-
-            <label>
-                {{ __('products.calculator.thickness') }}
-
-                <input
-                    id="depthInput"
-                    type="number"
-                    min="1"
-                    value="3"
-                >
-            </label>
-
-            <div class="calc-result">
-
-                <b id="bagResult">20</b>
-
-                <span>
-                    {{ __('products.calculator.result') }}
-                </span>
-
-            </div>
-
-        </div>
 
     </div>
 

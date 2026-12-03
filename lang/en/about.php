@@ -98,7 +98,7 @@ return [
                 'image' => 'arwa.jpeg',
             ],
             [
-                'name' => 'Sara Al-Saqqa',
+                'name' => 'Sara Alsaga',
                 'role' => 'Product Development Officer',
                 'description' => 'An architect who follows mix development and connects it to construction needs.',
                 'image' => 'srara.png',

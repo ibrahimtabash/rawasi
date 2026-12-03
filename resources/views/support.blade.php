@@ -31,29 +31,18 @@
     <div class="site-container support-introduction-grid">
 
         <div class="support-introduction-content">
-            <span class="eyebrow">إدارة دعمكم</span>
-
-            <h2>ماذا تفعل أن تعمل من خلال دعمكم؟</h2>
-
-            <p>
-                من خلال الدعم، إدارة الجودة، إدارة التوريدات الصحية، تعزيز تحسين نسب الجرار،
-                تطوير المنتج، وإدارة التوريدات الصحية، نعمل على تحويل العينة إلى منتج أكثر جاهزية.
-            </p>
-
-            <p>كل توريد يدعمنا على:</p>
-
+            <span class="eyebrow">{{ __('support.introduction.eyebrow') }}</span>
+            <h2>{{ __('support.introduction.title') }}</h2>
+            <p>{{ __('support.introduction.paragraph') }}</p>
+            <p>{{ __('support.introduction.list_intro') }}</p>
             <ul class="support-introduction-list">
-                <li>إدارة الجودة داخل المجتمع</li>
-                <li>تطوير الجودة وتعزيز نسب الجرار</li>
-                <li>توريد من الفكرة إلى منتج جاهز</li>
-                <li>تنفيذ التوريدات الصحية</li>
-                <li>دعم الجودة والنتائج الفنية</li>
-                <li>بناء توريدات جرارة</li>
+                @foreach (range(1, 6) as $item)
+                    <li>{{ __('support.introduction.items.' . $item) }}</li>
+                @endforeach
             </ul>
         </div>
-
         <div class="support-introduction-image">
-            <img src="{{ asset('assets/images/Support/side.png') }}" alt="إدارة دعمكم">
+            <img src="{{ asset('assets/images/Support/side.png') }}" alt="{{ __('support.introduction.image_alt') }}">
         </div>
 
     </div>

@@ -15,6 +15,8 @@ return [
     ],
 
     'market' => [
+        'eyebrow' => 'Built for local needs',
+        'image_alt' => 'Rawasi recycled aggregate cement product',
         'title' => 'Products Designed for Market Needs',
         'description' => 'Multiple package sizes help reduce waste and make transportation, storage, and application easier.',
     ],
@@ -49,14 +51,6 @@ return [
     ],
 
     'request_info' => 'Request Information',
-
-    'calculator' => [
-        'label' => 'Quantity Calculator',
-        'title' => 'How many bags do you need?',
-        'area' => 'Area (m²)',
-        'thickness' => 'Thickness (cm)',
-        'result' => 'approximately 50 kg bags',
-    ],
 
     'usage' => [
 

@@ -24,17 +24,6 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle?.setAttribute('aria-expanded', 'false');
     }));
 
-    const area = document.querySelector('#areaInput');
-    const depth = document.querySelector('#depthInput');
-    const result = document.querySelector('#bagResult');
-    const calculate = () => {
-        if (!area || !depth || !result) return;
-        result.textContent = Math.max(1, Math.ceil((Number(area.value) * Number(depth.value)) / 2.4));
-    };
-    area?.addEventListener('input', calculate);
-    depth?.addEventListener('input', calculate);
-    calculate();
-
     const statistics = document.querySelectorAll('.stat-number[data-target]');
     const animateStatistic = (element) => {
         const target = Number(element.dataset.target);
