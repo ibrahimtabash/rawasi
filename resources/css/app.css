@@ -884,12 +884,13 @@ html[dir="rtl"] .marketing-body {
 }
 
 .site-footer .brand img {
-    width: 170px;
-    height: auto;
+    width: 162px;
+    height: 62px;
+    object-fit: contain;
     filter: none;
-    background: #fff;
-    border-radius: 6px;
-    padding: 7px 10px;
+    background: transparent;
+    border-radius: 0;
+    padding: 0;
 }
 
 .site-footer h3 {
@@ -910,6 +911,17 @@ html[dir="rtl"] .marketing-body {
     display: flex;
     flex-direction: column;
     gap: 9px;
+}
+
+.site-footer .footer-contact {
+    align-items: flex-start;
+    text-align: start;
+}
+
+.site-footer .footer-contact a,
+.site-footer .footer-contact span {
+    unicode-bidi: isolate;
+    text-align: start;
 }
 
 .site-footer a:hover {
@@ -2273,7 +2285,8 @@ html[dir="rtl"] .marketing-body {
 }
 
 .team-member-image {
-    height: 240px;
+    aspect-ratio: 4 / 5;
+    width: 100%;
     overflow: hidden;
     background: #e2e0dd;
     border-radius: 22px 22px 0 0;
@@ -2285,6 +2298,7 @@ html[dir="rtl"] .marketing-body {
     object-fit: cover;
     object-position: center;
     border-radius: inherit;
+    display: block;
 }
 
 .team-member-content {
@@ -2376,16 +2390,9 @@ html[dir="rtl"] .marketing-body {
         transform-origin: right center;
     }
 
-    .team-member-card {
+    .team-members-grid {
         display: grid;
-        grid-template-columns: 120px 1fr;
-        text-align: start;
-    }
-
-    .team-member-image {
-        height: 170px;
-        min-height: 170px;
-        border-radius: 0;
+        grid-template-columns: 1fr;
     }
 
     .team-member-content {

@@ -87,35 +87,6 @@
         </div>
     </section>
 
-    <section class="section">
-        <div class="site-container">
-            <div class="section-heading">
-                <h2>{{ __('home.development_title') }}</h2>
-                <p>{{ __('home.development_description') }}</p>
-            </div>
-            <div class="develop-grid">
-                <article class="develop-card gray">
-                    <span class="product-development-ribbon">{{ __('home.development_eyebrow') }}</span>
-                    <img class="develop-cement-image" src="{{ asset('assets/images/cement.png') }}"
-                        alt="{{ __('home.sulfate_cement_title') }}">
-                    <div>
-                        <h3>{{ __('home.sulfate_cement_title') }}</h3>
-                        <p>{{ __('home.sulfate_cement_description') }}</p>
-                    </div>
-                </article>
-                <article class="develop-card white">
-                    <span class="product-development-ribbon">{{ __('home.development_eyebrow') }}</span>
-                    <img class="develop-cement-image" src="{{ asset('assets/images/white-cement.png') }}"
-                        alt="{{ __('home.white_cement_title') }}">
-                    <div>
-                        <h3>{{ __('home.white_cement_title') }}</h3>
-                        <p>{{ __('home.white_cement_description') }}</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
     <section class="impact">
         <div class="site-container">
             <span>✦</span>

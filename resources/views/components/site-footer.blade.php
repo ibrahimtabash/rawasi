@@ -2,7 +2,7 @@
     <div class="site-container footer-grid">
 
         <div class="footer-brand">
-            <a class="brand" href="{{ route('home') }}">
+            <a class="brand" href="{{ route('home') }}" aria-label="{{ __('marketing.site_name') }}">
                 <img
                     src="{{ asset('assets/images/rawasi-logo.png') }}"
                     alt="{{ __('marketing.site_name') }}"
@@ -34,19 +34,19 @@
             </a>
         </div>
 
-        <div>
+        <div class="footer-contact">
             <h3>{{ __('marketing.footer.contact') }}</h3>
 
-            <a href="tel:+970595676789" dir="ltr">
-                +970 59 567 6789
+            <a href="tel:+972567469606" dir="auto">
+                <bdi dir="ltr">+972 56-746-9606</bdi>
             </a>
 
-            <a href="mailto:rawasi.gaza@gmail.com">
-                rawasi.gaza@gmail.com
+            <a href="mailto:rawasi.gaza@gmail.com" dir="auto">
+                <bdi dir="ltr">rawasi.gaza@gmail.com</bdi>
             </a>
 
-            <span>
-                {{ __('marketing.footer.location') }}
+            <span dir="auto">
+                <bdi>{{ __('marketing.footer.location') }}</bdi>
             </span>
         </div>
 

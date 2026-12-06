@@ -107,7 +107,7 @@ return [
                 'name' => 'Alaa Abu Mor',
                 'role' => 'Business Development and Growth Officer',
                 'description' => 'Works on designing and managing the digital interface and improving user experience.',
-                'image' => 'alaa.jpg',
+                'image' => 'alaa.jpeg',
             ],
             [
                 'name' => 'Yousef Baroud',
