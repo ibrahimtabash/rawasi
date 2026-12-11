@@ -101,7 +101,7 @@ return [
                 'name' => 'Sara Alsaga',
                 'role' => 'Product Development Officer',
                 'description' => 'An architect who follows mix development and connects it to construction needs.',
-                'image' => 'srara.png',
+                'image' => 'sara.jpeg',
             ],
             [
                 'name' => 'Alaa Abu Mor',
