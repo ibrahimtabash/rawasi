@@ -56,7 +56,8 @@ return [
 
         'message' => 'Your Message',
 
-        'submit' => 'Send Message →',
+        'submit' => 'Send Message',
+        'success' => 'Your message has been received. The Rawasi team will contact you soon.',
     ],
 
 ];

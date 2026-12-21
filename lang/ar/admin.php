@@ -1,0 +1,136 @@
+<?php
+
+return [
+    'brand' => 'رواسي',
+    'forbidden' => 'لا تملك صلاحية الوصول إلى لوحة التحكم.',
+
+    'nav' => [
+        'section' => 'الإدارة',
+        'overview' => 'نظرة عامة',
+        'messages' => 'رسائل التواصل',
+        'donations' => 'تعهدات التبرع',
+        'site' => 'الموقع',
+        'view_website' => 'عرض الموقع',
+        'account_settings' => 'إعدادات الحساب',
+        'logout' => 'تسجيل الخروج',
+    ],
+
+    'dashboard' => [
+        'title' => 'لوحة التحكم',
+        'welcome' => 'أهلاً، :name',
+        'subtitle' => 'ملخص مباشر لكل ما يصل من الموقع.',
+        'updated_at' => 'آخر تحديث :time',
+        'stats' => [
+            'unread_messages' => 'رسائل غير مقروءة',
+            'open_messages' => 'رسائل بانتظار المتابعة',
+            'messages_this_month' => 'رسائل هذا الشهر',
+            'partnership_requests' => 'طلبات شراكة',
+            'pledged_amount' => 'إجمالي التعهدات',
+            'received_amount' => 'المبالغ المستلمة',
+            'total_pledges' => 'عدد التعهدات',
+            'vs_last_month' => 'مقارنة بالشهر الماضي',
+            'new_this_month' => 'جديد هذا الشهر',
+            'of_total' => 'من أصل :total',
+            'needs_reply' => 'تحتاج رداً',
+        ],
+        'activity' => 'النشاط خلال آخر 14 يوماً',
+        'activity_hint' => 'عدد الرسائل والتعهدات الواردة يومياً',
+        'by_subject' => 'الرسائل حسب الموضوع',
+        'recent_messages' => 'أحدث الرسائل',
+        'recent_pledges' => 'أحدث تعهدات التبرع',
+        'view_all' => 'عرض الكل',
+        'empty_messages' => 'لم تصل أي رسائل بعد. ستظهر هنا فور إرسال أي زائر لنموذج التواصل.',
+        'empty_pledges' => 'لا توجد تعهدات تبرع بعد.',
+    ],
+
+    'messages' => [
+        'title' => 'رسائل التواصل',
+        'subtitle' => 'كل الرسائل الواردة من نموذج "تواصل معنا".',
+        'show_title' => 'رسالة من :name',
+        'empty' => 'لا توجد رسائل مطابقة.',
+        'mark_unread' => 'تعليم كغير مقروءة',
+        'delete_confirm' => 'هل أنت متأكد من حذف هذه الرسالة نهائياً؟',
+    ],
+
+    'donations' => [
+        'title' => 'تعهدات التبرع',
+        'subtitle' => 'التعهدات المرسلة من صفحة "ادعمنا".',
+        'show_title' => 'تعهد من :name',
+        'empty' => 'لا توجد تعهدات مطابقة.',
+        'delete_confirm' => 'هل أنت متأكد من حذف هذا التعهد نهائياً؟',
+        'pledged' => 'إجمالي التعهدات (غير الملغاة)',
+        'received' => 'تم استلامه',
+    ],
+
+    'fields' => [
+        'name' => 'الاسم',
+        'phone' => 'الهاتف',
+        'email' => 'البريد الإلكتروني',
+        'subject' => 'الموضوع',
+        'message' => 'الرسالة',
+        'amount' => 'المبلغ',
+        'status' => 'الحالة',
+        'date' => 'التاريخ',
+        'notes' => 'ملاحظات داخلية',
+        'notes_hint' => 'لا تظهر للمرسل — للفريق فقط.',
+        'locale' => 'لغة الموقع',
+        'ip' => 'عنوان IP',
+        'received_at' => 'تاريخ الاستلام',
+        'sender' => 'المرسل',
+        'details' => 'تفاصيل',
+    ],
+
+    'actions' => [
+        'search' => 'بحث',
+        'search_placeholder' => 'ابحث بالاسم، البريد، الهاتف أو النص…',
+        'filter' => 'تصفية',
+        'reset' => 'إعادة تعيين',
+        'export' => 'تصدير CSV',
+        'save' => 'حفظ',
+        'save_notes' => 'حفظ الملاحظات',
+        'delete' => 'حذف',
+        'back' => 'رجوع',
+        'open' => 'فتح',
+        'reply_email' => 'الرد بالبريد',
+        'call' => 'اتصال',
+        'whatsapp' => 'واتساب',
+        'previous' => 'السابق',
+        'next' => 'التالي',
+        'all_statuses' => 'كل الحالات',
+        'all_subjects' => 'كل المواضيع',
+        'unread_only' => 'غير المقروءة فقط',
+        'change_status' => 'تغيير الحالة',
+    ],
+
+    'message_status' => [
+        'new' => 'جديدة',
+        'in_progress' => 'قيد المتابعة',
+        'replied' => 'تم الرد',
+        'archived' => 'مؤرشفة',
+    ],
+
+    'pledge_status' => [
+        'new' => 'جديد',
+        'contacted' => 'تم التواصل',
+        'received' => 'تم الاستلام',
+        'cancelled' => 'ملغى',
+    ],
+
+    'flash' => [
+        'updated' => 'تم حفظ التغييرات.',
+        'deleted' => 'تم الحذف.',
+        'marked_unread' => 'تم تعليمها كغير مقروءة.',
+    ],
+
+    'mail' => [
+        'greeting' => 'مرحباً،',
+        'contact_subject' => 'رسالة جديدة على موقع رواسي من :name',
+        'contact_intro' => 'وصلت رسالة جديدة عبر نموذج التواصل:',
+        'donation_subject' => 'تعهد تبرع جديد (:amount) من :name',
+        'donation_intro' => 'وصل تعهد تبرع جديد عبر الموقع:',
+        'open' => 'فتح في لوحة التحكم',
+    ],
+
+    'unread' => 'غير مقروءة',
+    'total' => 'الإجمالي',
+];

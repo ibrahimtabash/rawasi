@@ -80,7 +80,7 @@ return [
 
         ],
 
-        'safety_note' => 'ⓘ Mixing ratios and final applications are determined based on technical test results and product guidelines.',
+        'safety_note' => 'Mixing ratios and final applications are determined based on technical test results and product guidelines.',
 
     ],
 

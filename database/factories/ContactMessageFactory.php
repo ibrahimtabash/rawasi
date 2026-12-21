@@ -1,0 +1,27 @@
+<?php
+
+namespace Database\Factories;
+
+use App\Enums\ContactSubject;
+use App\Enums\MessageStatus;
+use App\Models\ContactMessage;
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+/**
+ * @extends Factory<ContactMessage>
+ */
+class ContactMessageFactory extends Factory
+{
+    public function definition(): array
+    {
+        return [
+            'name' => fake()->name(),
+            'phone' => '0599'.fake()->numerify('######'),
+            'email' => fake()->safeEmail(),
+            'subject' => fake()->randomElement(ContactSubject::cases()),
+            'message' => fake()->paragraph(),
+            'status' => MessageStatus::New,
+            'locale' => 'ar',
+        ];
+    }
+}

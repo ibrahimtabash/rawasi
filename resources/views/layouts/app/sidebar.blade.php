@@ -2,7 +2,6 @@
 <html
     lang="{{ str_replace('_', '-', app()->getLocale()) }}"
     dir="{{ app()->getLocale() === 'ar' ? 'rtl' : 'ltr' }}"
-    class="dark"
 >
     <head>
         @include('partials.head')
@@ -29,26 +28,28 @@
 
 
             {{-- Main Navigation --}}
+            @if (auth()->user()->isAdmin())
+            @php
+                $unreadMessages = \App\Models\ContactMessage::unread()->count();
+                $unreadPledges = \App\Models\DonationPledge::unread()->count();
+            @endphp
+
             <flux:sidebar.nav>
-
-                <flux:sidebar.group
-                    :heading="__('dashboard.sidebar.management')"
-                    class="grid"
-                >
-
-                    <flux:sidebar.item
-                        icon="home"
-                        :href="route('dashboard')"
-                        :current="request()->routeIs('dashboard')"
-                        wire:navigate
-                    >
-                        {{ __('dashboard.sidebar.dashboard') }}
+                <flux:sidebar.group :heading="__('admin.nav.section')" class="grid">
+                    <flux:sidebar.item icon="squares-2x2" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
+                        {{ __('admin.nav.overview') }}
                     </flux:sidebar.item>
 
+                    <flux:sidebar.item icon="inbox" :href="route('admin.messages.index')" :current="request()->routeIs('admin.messages.*')" :badge="$unreadMessages ?: null" wire:navigate>
+                        {{ __('admin.nav.messages') }}
+                    </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="heart" :href="route('admin.donations.index')" :current="request()->routeIs('admin.donations.*')" :badge="$unreadPledges ?: null" wire:navigate>
+                        {{ __('admin.nav.donations') }}
+                    </flux:sidebar.item>
                 </flux:sidebar.group>
-
             </flux:sidebar.nav>
-
+            @endif
 
             <flux:spacer />
 
@@ -57,10 +58,11 @@
             <flux:sidebar.nav>
 
                 <flux:sidebar.item
-                    icon="home"
+                    icon="globe-alt"
                     :href="route('home')"
+                    target="_blank"
                 >
-                    {{ __('dashboard.sidebar.view_website') }}
+                    {{ __('admin.nav.view_website') }}
                 </flux:sidebar.item>
 
 
@@ -69,7 +71,7 @@
                     :href="route('profile.edit')"
                     wire:navigate
                 >
-                    {{ __('dashboard.sidebar.account_settings') }}
+                    {{ __('admin.nav.account_settings') }}
                 </flux:sidebar.item>
 
             </flux:sidebar.nav>
@@ -149,7 +151,7 @@
                             icon="cog"
                             wire:navigate
                         >
-                            {{ __('dashboard.sidebar.account_settings') }}
+                            {{ __('admin.nav.account_settings') }}
                         </flux:menu.item>
 
                     </flux:menu.radio.group>
@@ -172,7 +174,7 @@
                             class="w-full cursor-pointer"
                             data-test="logout-button"
                         >
-                            {{ __('dashboard.sidebar.logout') }}
+                            {{ __('admin.nav.logout') }}
                         </flux:menu.item>
                     </form>
 

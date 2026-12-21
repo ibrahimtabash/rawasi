@@ -14,4 +14,6 @@ return [
     'submit' => 'Continue to donate',
     'secure_note' => 'Your information is handled securely. We will contact you with the available donation options.',
     'back_home' => 'Back to home',
+    'success' => 'Thank you! We received your pledge and the Rawasi team will contact you with the available donation options.',
+    'custom_placeholder' => 'Enter amount',
 ];

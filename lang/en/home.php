@@ -20,6 +20,7 @@ return [
     'product_benefit_2' => 'Consistent quality and less waste',
     'product_benefit_3' => 'An affordable and eco-friendly solution',
     'product_link' => 'Learn more about the product',
+    'product_image_alt' => 'Hands holding a Rawasi mix with a green sprout',
 
     'uses_eyebrow' => 'Suggested Applications',
     'uses_title' => 'One Solution, Many Applications',
@@ -59,7 +60,9 @@ return [
     'impact_description' => 'Every Rawasi bag means less rubble, a recovered local resource, and one step closer to reconstruction.',
     'impact_button' => 'Our Story & Impact',
     'hero_image_alt' => 'Sustainable building materials at a reconstruction site',
-    'page_title' => 'Rawasi ',
+    'page_title' => 'Rawasi | From the rubble, we build hope',
+    'meta_description' => 'Rawasi — sustainable dry building mixes made from recycled rubble to support the reconstruction of Gaza.',
+    'development_cta' => 'Follow our product development',
 
 
 

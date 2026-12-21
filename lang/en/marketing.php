@@ -3,6 +3,8 @@
 return [
 
     'site_name' => 'Rawasi',
+    'skip_to_content' => 'Skip to content',
+    'breadcrumb_home' => 'Home',
 
     'meta_description' => 'Rawasi — sustainable dry building mixes made from recycled rubble to support the reconstruction of Gaza.',
 

@@ -1,0 +1,136 @@
+<?php
+
+return [
+    'brand' => 'Rawasi',
+    'forbidden' => 'You do not have access to the dashboard.',
+
+    'nav' => [
+        'section' => 'Management',
+        'overview' => 'Overview',
+        'messages' => 'Contact messages',
+        'donations' => 'Donation pledges',
+        'site' => 'Website',
+        'view_website' => 'View website',
+        'account_settings' => 'Account settings',
+        'logout' => 'Log out',
+    ],
+
+    'dashboard' => [
+        'title' => 'Dashboard',
+        'welcome' => 'Welcome, :name',
+        'subtitle' => 'A live summary of everything coming in from the website.',
+        'updated_at' => 'Updated :time',
+        'stats' => [
+            'unread_messages' => 'Unread messages',
+            'open_messages' => 'Awaiting follow-up',
+            'messages_this_month' => 'Messages this month',
+            'partnership_requests' => 'Partnership requests',
+            'pledged_amount' => 'Total pledged',
+            'received_amount' => 'Received',
+            'total_pledges' => 'Pledges',
+            'vs_last_month' => 'vs last month',
+            'new_this_month' => 'new this month',
+            'of_total' => 'of :total total',
+            'needs_reply' => 'need a reply',
+        ],
+        'activity' => 'Activity — last 14 days',
+        'activity_hint' => 'Messages and pledges received per day',
+        'by_subject' => 'Messages by subject',
+        'recent_messages' => 'Latest messages',
+        'recent_pledges' => 'Latest donation pledges',
+        'view_all' => 'View all',
+        'empty_messages' => 'No messages yet. They will show up here as soon as a visitor submits the contact form.',
+        'empty_pledges' => 'No donation pledges yet.',
+    ],
+
+    'messages' => [
+        'title' => 'Contact messages',
+        'subtitle' => 'Every message sent through the "Contact us" form.',
+        'show_title' => 'Message from :name',
+        'empty' => 'No matching messages.',
+        'mark_unread' => 'Mark as unread',
+        'delete_confirm' => 'Permanently delete this message?',
+    ],
+
+    'donations' => [
+        'title' => 'Donation pledges',
+        'subtitle' => 'Pledges submitted from the "Support us" page.',
+        'show_title' => 'Pledge from :name',
+        'empty' => 'No matching pledges.',
+        'delete_confirm' => 'Permanently delete this pledge?',
+        'pledged' => 'Total pledged (not cancelled)',
+        'received' => 'Received',
+    ],
+
+    'fields' => [
+        'name' => 'Name',
+        'phone' => 'Phone',
+        'email' => 'Email',
+        'subject' => 'Subject',
+        'message' => 'Message',
+        'amount' => 'Amount',
+        'status' => 'Status',
+        'date' => 'Date',
+        'notes' => 'Internal notes',
+        'notes_hint' => 'Never shown to the sender — team only.',
+        'locale' => 'Site language',
+        'ip' => 'IP address',
+        'received_at' => 'Received',
+        'sender' => 'Sender',
+        'details' => 'Details',
+    ],
+
+    'actions' => [
+        'search' => 'Search',
+        'search_placeholder' => 'Search name, email, phone or text…',
+        'filter' => 'Filter',
+        'reset' => 'Reset',
+        'export' => 'Export CSV',
+        'save' => 'Save',
+        'save_notes' => 'Save notes',
+        'delete' => 'Delete',
+        'back' => 'Back',
+        'open' => 'Open',
+        'reply_email' => 'Reply by email',
+        'call' => 'Call',
+        'whatsapp' => 'WhatsApp',
+        'previous' => 'Previous',
+        'next' => 'Next',
+        'all_statuses' => 'All statuses',
+        'all_subjects' => 'All subjects',
+        'unread_only' => 'Unread only',
+        'change_status' => 'Change status',
+    ],
+
+    'message_status' => [
+        'new' => 'New',
+        'in_progress' => 'In progress',
+        'replied' => 'Replied',
+        'archived' => 'Archived',
+    ],
+
+    'pledge_status' => [
+        'new' => 'New',
+        'contacted' => 'Contacted',
+        'received' => 'Received',
+        'cancelled' => 'Cancelled',
+    ],
+
+    'flash' => [
+        'updated' => 'Changes saved.',
+        'deleted' => 'Deleted.',
+        'marked_unread' => 'Marked as unread.',
+    ],
+
+    'mail' => [
+        'greeting' => 'Hello,',
+        'contact_subject' => 'New Rawasi website message from :name',
+        'contact_intro' => 'A new message arrived through the contact form:',
+        'donation_subject' => 'New donation pledge (:amount) from :name',
+        'donation_intro' => 'A new donation pledge arrived through the website:',
+        'open' => 'Open in dashboard',
+    ],
+
+    'unread' => 'Unread',
+    'total' => 'Total',
+];
