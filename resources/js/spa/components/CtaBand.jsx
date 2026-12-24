@@ -4,12 +4,12 @@ import NavLink from './NavLink';
 import { ease, Magnetic } from './motion';
 import { useLocale, useT } from '../lib/i18n';
 
-export default function CtaBand({ title, text, primary, primaryHref, showDonate = true }) {
+export default function CtaBand({ title, text, primary, primaryHref, showDonate = true, spaced = false }) {
     const t = useT();
     const { routes } = useLocale();
 
     return (
-        <section className="section tight" style={{ paddingTop: 0 }}>
+        <section className="section tight" style={spaced ? undefined : { paddingTop: 0 }}>
             <div className="container">
                 <motion.div
                     className="cta-band"

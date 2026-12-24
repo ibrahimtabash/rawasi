@@ -168,35 +168,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Under development */}
-            <section className="section">
-                <div className="container">
-                    <div className="section-head center">
-                        <Reveal as="span" className="eyebrow leaf">{t('home.development_eyebrow')}</Reveal>
-                        <SplitTitle as="h2" className="title" html={t('home.development_title')} inView />
-                        <Reveal as="p" delay={0.1}>{t('home.development_description')}</Reveal>
-                    </div>
-
-                    <Stagger className="card-grid cols-2" gap={0.15}>
-                        {[['cement.png', 'sulfate_cement'], ['white-cement.png', 'white_cement']].map(([image, key]) => (
-                            <StaggerItem key={key} style={{ display: 'grid' }}>
-                                <Tilt className="dev-card" max={4}>
-                                    <figure>
-                                        <img src={`/assets/images/${image}`} alt={t(`home.${key}_title`)} loading="lazy" />
-                                        <span className="tag dark"><Icon name="flask" size={15} /> {t('home.under_development')}</span>
-                                    </figure>
-                                    <div>
-                                        <h3>{t(`home.${key}_title`)}</h3>
-                                        <p>{t(`home.${key}_description`)}</p>
-                                    </div>
-                                </Tilt>
-                            </StaggerItem>
-                        ))}
-                    </Stagger>
-                </div>
-            </section>
-
-            <CtaBand title={t('home.impact_title')} text={t('home.impact_description')} primary={t('home.impact_button')} primaryHref={routes.about} />
+            <CtaBand title={t('home.impact_title')} text={t('home.impact_description')} primary={t('home.impact_button')} primaryHref={routes.about} spaced />
         </>
     );
 }
