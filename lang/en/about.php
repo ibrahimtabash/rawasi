@@ -112,7 +112,7 @@ return [
             [
                 'name' => 'Yousef Baroud',
                 'role' => 'Executive Management',
-                'description' => 'A mechanical engineer who contributes to improving mix performance and simulating technical aspects.',
+                'description' => 'A biomedical engineer who contributes to improving mix performance and simulating technical aspects.',
                 'image' => 'yousef.jpeg',
             ],
             [
